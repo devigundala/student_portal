@@ -1,0 +1,31 @@
+<%- include("partials/header.ejs") %>
+
+<div class="px-4 pt-5 my-5 text-center border-bottom">
+  <h1 class="display-5 text-body-emphasis">Persona</h1>
+  <h1 class="display-3 fw-bold text-body-emphasis">A Student Portal</h1>
+
+  <div class="overflow-hidden" style="max-height: 60vh;">
+    <div class="container px-5">
+      <img src="/resourses/main_image.jpg" class="img-fluid border rounded-3 shadow-lg mb-4"
+        alt="Banner image" width="700" height="500" loading="lazy">
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <% Object.keys(posts).forEach(function(key) { %>
+      <% let post = posts[key]; %>
+      <div class="col-md-3 col-lg-6 mb-4 ps-3">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title"><%= post.name %></h5>
+            <h6 class="card-subtitle mb-2 text-muted"><%= post.mobile %></h6>
+            <p class="card-text"><%= post.feild %></p>
+            <span class="badge bg-secondary"><%= post.location %></span>
+          </div>
+        </div>
+      </div>
+    <% }) %>
+  </div>
+</div>

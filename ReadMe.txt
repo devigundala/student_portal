@@ -1,0 +1,1 @@
+https://www.wix.com/website-template/view/html/2004?originUrl=https%3A%2F%2Fwww.wix.com%2Fwebsite%2Ftemplates%2Fhtml%2Fblog&tpClick=view_button&esi=04a4a408-058d-475a-b3d5-af1b1715683f
